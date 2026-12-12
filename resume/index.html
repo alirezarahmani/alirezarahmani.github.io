@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Resume — Alireza Rahmani Khalili, Principal Software Engineer</title>
+  <meta name="description" content="Resume of Alireza Rahmani Khalili — Principal Software Engineer and AI Systems Engineer with 10+ years designing distributed systems, Domain-Driven Design, and production AI." />
+  <meta name="author" content="Alireza Rahmani Khalili" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://alireza.engineer/resume/" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://alireza.engineer/resume/" />
+  <meta property="og:title" content="Resume — Alireza Rahmani Khalili, Principal Software Engineer" />
+  <meta property="og:description" content="10+ years designing distributed systems, Domain-Driven Design, event-driven architecture, and production AI. Principal Software Engineer at RoomVu." />
+  <meta property="og:image" content="https://alireza.engineer/og-image.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Resume — Alireza Rahmani Khalili, Principal Software Engineer" />
+  <meta name="twitter:description" content="10+ years designing distributed systems, Domain-Driven Design, event-driven architecture, and production AI." />
+  <meta name="twitter:image" content="https://alireza.engineer/og-image.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://alireza.engineer/#person",
+    "name": "Alireza Rahmani Khalili",
+    "url": "https://alireza.engineer/",
+    "image": "https://alireza.engineer/og-image.png",
+    "jobTitle": ["Principal Software Engineer", "AI Systems Engineer", "Software Architect"],
+    "description": "Software engineer with 10+ years designing data-intensive distributed systems, Domain-Driven Design, event-driven architecture, and production AI systems including RAG and agentic workflows.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Shahid Beheshti University",
+        "address": { "@type": "PostalAddress", "addressLocality": "Tehran", "addressCountry": "IR" }
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Shamsipour University",
+        "address": { "@type": "PostalAddress", "addressLocality": "Tehran", "addressCountry": "IR" }
+      }
+    ],
+    "knowsAbout": [
+      "Domain-Driven Design", "Distributed Systems", "Event-Driven Architecture",
+      "RAG Systems", "AI Engineering", "Microservices", "Software Architecture"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/rahmanikhalili/",
+      "https://dzone.com/authors/alirezarahmani",
+      "https://nidly.substack.com",
+      "https://github.com/alirezarahmani"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../lib/styles.css" />
+
+  <style>
+    /* ============================================================
+       Resume page — additional styles
+       ============================================================ */
+    .resume-hero {
+      padding-top: clamp(110px, 16vh, 180px);
+      padding-bottom: clamp(48px, 8vh, 80px);
+      text-align: center;
+    }
+    .resume-hero .eyebrow { justify-content: center; margin-bottom: 24px; }
+    .resume-hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      letter-spacing: -0.04em;
+      line-height: 1.05;
+      margin: 0 auto;
+    }
+    .resume-hero h1 .grad {
+      background: linear-gradient(110deg, #071547 0%, #143675 55%, #2856A0 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: none;
+    }
+    .resume-hero .hero-lead {
+      max-width: 54ch;
+      margin: 20px auto 0;
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+      color: var(--ink-2);
+    }
+    .resume-hero .hero-cta { justify-content: center; margin-top: 32px; }
+
+    /* ---- Resume body ---- */
+    .resume-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .r-section {
+      margin-bottom: 52px;
+    }
+    .r-section-title {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      color: var(--accent-soft);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    /* Summary */
+    .r-summary {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--ink-2);
+    }
+
+    /* Experience */
+    .r-job { margin-bottom: 36px; }
+    .r-job:last-child { margin-bottom: 0; }
+    .r-job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .r-company {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+    .r-period {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--ink-3);
+      white-space: nowrap;
+      padding-top: 2px;
+    }
+    .r-role {
+      font-size: 0.88rem;
+      color: var(--ink-2);
+      margin-bottom: 14px;
+      font-style: italic;
+    }
+    .r-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .r-bullets li {
+      font-size: 0.93rem;
+      line-height: 1.6;
+      color: var(--ink-2);
+      padding-left: 18px;
+      position: relative;
+    }
+    .r-bullets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+    }
+
+    /* Skills */
+    .r-skills-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .r-skill-row {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 16px;
+      align-items: baseline;
+      font-size: 0.93rem;
+    }
+    .r-skill-label {
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    .r-skill-value { color: var(--ink-2); line-height: 1.55; }
+
+    /* Education */
+    .r-edu-list { display: flex; flex-direction: column; gap: 18px; }
+    .r-edu-item {}
+    .r-edu-degree { font-size: 0.95rem; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; }
+    .r-edu-school { font-size: 0.88rem; color: var(--ink-3); margin-top: 2px; }
+
+    /* Certs + Languages row */
+    .r-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .r-cert-list, .r-lang-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .r-cert-list li, .r-lang-list li {
+      font-size: 0.93rem;
+      color: var(--ink-2);
+    }
+    .r-cert-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .r-cert-list a:hover { text-decoration: underline; }
+
+    @media (max-width: 640px) {
+      .r-skill-row { grid-template-columns: 1fr; gap: 4px; }
+      .r-two-col { grid-template-columns: 1fr; gap: 32px; }
+      .r-job-header { flex-direction: column; gap: 2px; }
+    }
+
+    /* ============================================================
+       Print stylesheet
+       ============================================================ */
+    @media print {
+      /* Hide all site chrome */
+      .nav, .bg-field, .bg-grid, #particles,
+      .resume-hero .hero-cta, footer, .back-link-wrap { display: none !important; }
+
+      /* Reset backgrounds and colors */
+      * { background: transparent !important; color: #000 !important;
+          box-shadow: none !important; text-shadow: none !important; }
+      a { color: #1a40a0 !important; text-decoration: underline; }
+      .grad { -webkit-text-fill-color: #07111F !important; background: none !important; }
+
+      /* Layout */
+      body { font-size: 10pt; line-height: 1.4; }
+      .wrap { max-width: 100% !important; padding: 0 !important; }
+      .resume-wrap { max-width: 100% !important; }
+      .resume-hero {
+        padding-top: 0 !important;
+        padding-bottom: 20pt !important;
+        text-align: left !important;
+        border-bottom: 1pt solid #ccc;
+      }
+      .resume-hero h1 { font-size: 20pt !important; }
+      .resume-hero .hero-lead { font-size: 10pt !important; margin: 6pt 0 0 0 !important; }
+      .resume-hero .eyebrow { display: none; }
+      .section-pad { padding: 0 !important; }
+
+      .r-section { margin-bottom: 18pt; page-break-inside: avoid; }
+      .r-section-title { font-size: 7pt !important; margin-bottom: 8pt; padding-bottom: 4pt; border-bottom: 0.5pt solid #999; }
+      .r-summary { font-size: 9.5pt !important; }
+      .r-job { margin-bottom: 14pt; page-break-inside: avoid; }
+      .r-company { font-size: 10pt !important; }
+      .r-period { font-size: 8pt !important; }
+      .r-role { font-size: 9pt !important; margin-bottom: 6pt; }
+      .r-bullets li { font-size: 9pt !important; gap: 4px; padding-left: 12pt; }
+      .r-skill-row { grid-template-columns: 130pt 1fr; font-size: 9pt !important; }
+      .r-edu-degree { font-size: 9.5pt !important; }
+      .r-edu-school { font-size: 9pt !important; }
+      .r-cert-list li, .r-lang-list li { font-size: 9pt !important; }
+
+      @page {
+        margin: 16mm 16mm 16mm 16mm;
+        size: A4;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-field" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true" role="presentation"></canvas>
+
+  <!-- ===================== NAV ===================== -->
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="/">
+      <span class="mark">A</span>
+      <span><span class="brand-name">Alireza</span><span class="brand-tld">.engineer</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="/#home">Home</a>
+      <a href="/#architecture">Architecture</a>
+      <a href="/#writing">Writing</a>
+      <a href="/talks/">Talks</a>
+      <a href="/consulting/">Consulting</a>
+      <a href="/resume/" style="color:var(--ink)">Resume</a>
+      <a href="/#about">About</a>
+    </div>
+    <a class="nav-social" href="https://www.linkedin.com/in/rahmanikhalili/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.2 8h4.6v13H.2V8zm7.5 0h4.4v1.78h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3 5.42 6.92V21h-4.6v-6.12c0-1.46-.02-3.34-2.04-3.34-2.04 0-2.35 1.6-2.35 3.24V21h-4.6V8z"/></svg>
+    </a>
+    <a class="nav-cta" href="/consulting/">Consulting</a>
+    <button class="nav-burger" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="top" class="section-pad resume-hero" aria-label="Resume header">
+    <div class="wrap">
+      <div class="eyebrow reveal">Resume</div>
+      <h1 class="reveal" data-d="1">
+        <span class="grad">Alireza Rahmani Khalili</span>
+      </h1>
+      <p class="hero-lead reveal" data-d="2">Principal Software Engineer · AI Systems Engineer · Dubai, UAE</p>
+      <div class="hero-cta reveal" data-d="3">
+        <a class="btn btn-primary" href="/assets/Alireza-Rahmani-Khalili-Resume-AI-Engineer.pdf" download>
+          Download PDF
+          <svg class="arr" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3M6 9l6 6 6-6M3 20h18"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="/">Back to Portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESUME CONTENT ===================== -->
+  <section class="section-pad" aria-label="Resume content" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="resume-wrap">
+
+        <!-- Summary -->
+        <div class="r-section reveal">
+          <div class="r-section-title">Summary</div>
+          <p class="r-summary">Software engineer with 10+ years designing data-intensive, distributed systems. Work spans high-throughput data platforms, event-driven architectures, and domain-driven design. Currently at RoomVu, designing ingestion and reconciliation pipelines across 80+ MLS providers, and RAG-based entity resolution for reconciling agent profiles across inconsistent data sources.</p>
+        </div>
+
+        <!-- Experience -->
+        <div class="r-section reveal" data-d="1">
+          <div class="r-section-title">Work Experience</div>
+
+          <div class="r-job">
+            <div class="r-job-header">
+              <span class="r-company">RoomVu, Vancouver, British Columbia, Canada</span>
+              <span class="r-period">11/2022 — Present</span>
+            </div>
+            <div class="r-role">Principal Software Engineer · Full-time · Fully Remote</div>
+            <ul class="r-bullets">
+              <li>Built MLS ingestion pipelines across 80+ providers (100K+ requests/day), with idempotent reconciliation of conflicting upstream data.</li>
+              <li>Built Go services for image processing and CDN-backed delivery, cutting image failure rates in high-traffic media flows.</li>
+              <li>Built RAG-based entity resolution reconciling hundreds of thousands of agent profiles; owned embedding pipeline and retrieval quality end to end, including re-indexing as source data changed.</li>
+              <li>Designed hybrid search (vector + keyword) for listing and agent discovery, replacing a keyword-only system.</li>
+            </ul>
+          </div>
+
+          <div class="r-job">
+            <div class="r-job-header">
+              <span class="r-company">Worksome, Copenhagen, Denmark</span>
+              <span class="r-period">11/2019 — 12/2022</span>
+            </div>
+            <div class="r-role">Tech Team Lead · Full-time · On-site</div>
+            <ul class="r-bullets">
+              <li>Led the decomposition of the monolith into microservices, using domain-driven design to define service boundaries; cut deployment time from 45 to 8 minutes and raised test coverage from 40% to 85%.</li>
+              <li>Built the contractor management system (VMS) serving 1K+ active contractor-client engagements; automated compliance and document verification.</li>
+              <li>Designed Elasticsearch-based candidate search, replacing SQL-based filtering with relevance-ranked matching across skills, rates, and availability.</li>
+              <li>Mentored engineers and set up the team's code review and testing standards as the team grew.</li>
+            </ul>
+          </div>
+
+          <div class="r-job">
+            <div class="r-job-header">
+              <span class="r-company">Selected Geeks, Brighton, England, United Kingdom</span>
+              <span class="r-period">05/2017 — 11/2019</span>
+            </div>
+            <div class="r-role">Tech Team Lead · Full-time · Hybrid</div>
+            <ul class="r-bullets">
+              <li>Rebuilt core order processing and inventory services using Symfony and Node.js with RabbitMQ for async workflows, cutting order processing from 12 seconds to under 2 and enabling real-time stock updates across POS terminals.</li>
+              <li>Redesigned data synchronization between back-office and customer-facing systems, eliminating consistency gaps that were causing operational failures for restaurant operators.</li>
+              <li>Delivered a React-based operator dashboard, moving 80% of common operations to self-service.</li>
+              <li>Led a team of 4 backend engineers across restaurant and back-office management domains.</li>
+            </ul>
+          </div>
+
+          <div class="r-job">
+            <div class="r-job-header">
+              <span class="r-company">SnappMarket, Tehran, Iran</span>
+              <span class="r-period">06/2015 — 04/2017</span>
+            </div>
+            <div class="r-role">Senior Software Engineer · Full-time · On-site</div>
+            <ul class="r-bullets">
+              <li>Applied domain-driven design across customer, logistics, and warehouse domains.</li>
+              <li>Built and operated core e-commerce and logistics backends processing 20K+ daily orders, using Symfony, MySQL, and Redis.</li>
+              <li>Designed inventory synchronization across 20+ physical hypermarket locations, enabling real-time stock visibility and reducing overselling incidents.</li>
+            </ul>
+          </div>
+
+          <div class="r-job">
+            <div class="r-job-header">
+              <span class="r-company">Digikala, Tehran, Iran</span>
+              <span class="r-period">03/2014 — 05/2015</span>
+            </div>
+            <div class="r-role">Software Engineer · Full-time · On-site</div>
+            <ul class="r-bullets">
+              <li>Contributed to backend systems for a large-scale e-commerce platform serving millions of users, focusing on delivery domain logic and search functionality using PHP and Elasticsearch, during a migration from .NET to PHP.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="r-section reveal" data-d="2">
+          <div class="r-section-title">Skills</div>
+          <div class="r-skills-grid">
+            <div class="r-skill-row">
+              <span class="r-skill-label">Languages</span>
+              <span class="r-skill-value">Go, PHP (Symfony, Laravel), Node.js, Python</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-label">Architecture</span>
+              <span class="r-skill-value">Domain-Driven Design, Hexagonal Architecture, Event-Driven Systems, Microservices, CQRS, Event Sourcing, API Design</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-label">Data &amp; Messaging</span>
+              <span class="r-skill-value">PostgreSQL, MySQL, Redis, Elasticsearch, Kafka, RabbitMQ</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-label">Infrastructure</span>
+              <span class="r-skill-value">AWS (Lambda, S3, API Gateway, SNS, SES), Docker, Kubernetes, Nginx, GitLab CI/CD</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-label">Observability</span>
+              <span class="r-skill-value">Grafana, ELK Stack, CloudWatch</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-label">Practices</span>
+              <span class="r-skill-value">TDD, BDD, Integration Testing, AI-Assisted Development</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-label">Frontend</span>
+              <span class="r-skill-value">React, Next.js, TypeScript</span>
+            </div>
+            <div class="r-skill-row">
+              <span class="r-skill-label">AI Systems</span>
+              <span class="r-skill-value">RAG, Hybrid Retrieval (vector + keyword), Entity Resolution, Embedding Pipelines and Re-indexing, Vector Databases, Semantic Search, LLM Integration (Claude, GPT)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="r-section reveal" data-d="3">
+          <div class="r-section-title">Education</div>
+          <div class="r-edu-list">
+            <div class="r-edu-item">
+              <div class="r-edu-degree">M.Sc. Computer Science</div>
+              <div class="r-edu-school">Shahid Beheshti University, Tehran, Iran · 2014 — 2016</div>
+            </div>
+            <div class="r-edu-item">
+              <div class="r-edu-degree">B.Sc. Computer Software Engineering</div>
+              <div class="r-edu-school">Shamsipour University, Tehran, Iran · 2011 — 2014</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications + Languages -->
+        <div class="r-section reveal" data-d="4">
+          <div class="r-two-col">
+            <div>
+              <div class="r-section-title">Certifications</div>
+              <ul class="r-cert-list">
+                <li><a href="https://connect.symfony.com/profile/alireza_rahmani" target="_blank" rel="noopener">Symfony 6 Certified Engineer</a></li>
+                <li><a href="https://dzone.com/authors/alirezarahmani" target="_blank" rel="noopener">DZone Core Engineer</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="r-section-title">Languages</div>
+              <ul class="r-lang-list">
+                <li>English (Fluent)</li>
+                <li>Persian (Native)</li>
+                <li>French (B2)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <span>© <span id="year"></span> Alireza Rahmani Khalili · Principal Software Engineer</span>
+      <span class="mono" style="margin:0">Built for the AI era · DDD × Distributed × GenAI</span>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="../lib/site.js"></script>
+</body>
+</html>
